@@ -1,0 +1,15 @@
+{
+  "name": "solana-curvature-dispersion-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Causal local-linear trend-curvature breakout and liquidity-weighted cross-sectional rank-dispersion trading bot for Solana 1h bars (agent-fun/bars-replay/v1).",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node --test tests/*.test.ts"
+  }
+}
